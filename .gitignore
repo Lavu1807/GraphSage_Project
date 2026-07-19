@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environments
+venv/
+.env
+.venv
+
+# Operating System & IDE
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+
+# Logs and Temporary Files
+logs/
+*.log
+tmp/
+temp/
+
+# Application Data
+data/
+uploads/
+processed/
+data/chroma/
+data/faiss/
+data/feedback/
+data/metadata/
+traces/
+
+# Testing & Benchmarking
+evaluation/reports/
+evaluation/plots/
+.pytest_cache/
+htmlcov/
+.coverage
+.ruff_cache/
+.mypy_cache/

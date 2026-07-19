@@ -1,0 +1,35 @@
+{
+  "__comment__": "NOTE: This is an explicitly illustrative payload demonstrating GraphSage's internal data structures, not an actual benchmark output.",
+  "query": "Why is cross-encoder reranking necessary in hybrid retrieval?",
+  "answer": "Cross-encoder reranking is necessary because fusing vector and graph searches produces highly noisy context [1]. While bi-encoders are fast, cross-encoders accurately measure relevancy, acting as a crucial bottleneck to filter out unrelated graph nodes before LLM generation [2].",
+  "citations": [
+    {
+      "text": "fusing vector and graph searches produces highly noisy context",
+      "document_id": "DOC0042",
+      "chunk_id": "DOC0042_CH015",
+      "page_number": 12
+    },
+    {
+      "text": "acting as a crucial bottleneck to filter out unrelated graph nodes before LLM generation",
+      "document_id": "DOC0042",
+      "chunk_id": "DOC0042_CH018",
+      "page_number": 14
+    }
+  ],
+  "retrieved_chunks": 15,
+  "graph_paths": [
+    "(HybridRetriever)-[:REQUIRES]->(CrossEncoder)",
+    "(CrossEncoder)-[:FILTERS]->(ContextNoise)"
+  ],
+  "vector_scores": [0.82, 0.79, 0.65],
+  "rerank_scores": [0.94, 0.89, -0.45],
+  "verification": {
+    "status": "PASSED",
+    "hallucinations_detected": 0
+  },
+  "confidence": {
+    "overall_score": 96.5,
+    "is_reliable": true
+  },
+  "execution_time": "1450ms"
+}

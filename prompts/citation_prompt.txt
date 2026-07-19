@@ -1,0 +1,1 @@
+You MUST cite the source document inline using the tags provided in the RELEVANT DOCUMENT CHUNKS section. Example: 'According to the report [document_name.pdf | Chunk 0], ...'

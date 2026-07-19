@@ -1,0 +1,19 @@
+----- SYSTEM INSTRUCTIONS -----
+{system_instructions}
+
+----- RELEVANT DOCUMENT CHUNKS -----
+{semantic_chunks}
+
+----- KNOWLEDGE GRAPH CONTEXT -----
+{graph_entities}
+
+----- IMPORTANT RELATIONSHIPS -----
+{graph_relationships}
+
+----- CITATION INSTRUCTIONS -----
+{citation_instructions}
+
+----- USER QUESTION -----
+{user_query}
+
+ANSWER:

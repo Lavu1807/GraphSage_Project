@@ -1,0 +1,51 @@
+[tool.black]
+line-length = 100
+target-version = ['py311']
+include = '\.pyi?$'
+
+[tool.isort]
+profile = "black"
+line_length = 100
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+select = [
+    "E",   # pycodestyle errors
+    "W",   # pycodestyle warnings
+    "F",   # pyflakes
+    "C90", # mccabe complexity
+    "I",   # isort
+    "N",   # pep8-naming
+    "B",   # flake8-bugbear
+    "UP",  # pyupgrade
+    "PT",  # flake8-pytest-style
+]
+ignore = []
+
+[tool.ruff.mccabe]
+max-complexity = 10
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+warn_return_any = true
+warn_unused_ignores = true
+disallow_untyped_defs = true
+disallow_incomplete_defs = true
+check_untyped_defs = true
+exclude = [
+    "tests",
+    "scripts",
+    "docs"
+]
+
+[[tool.mypy.overrides]]
+module = [
+    "langchain.*",
+    "neo4j.*",
+    "chromadb.*",
+    "psutil.*",
+    "matplotlib.*"
+]
+ignore_missing_imports = true
